@@ -1,0 +1,6 @@
+{
+  "name": "Snaply",
+  "description": "A snapchat-inspired social app featuring real-time photo sharing, stories, and disappearing messages.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["Real-time Chat", "Photo Stories", "Camera Integration"]
+}
